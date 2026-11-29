@@ -21,6 +21,9 @@
     noctalia = {
       url = "github:noctalia-dev/noctalia";
     };
+    luciole = {
+      url = "github:noctalia-dev/luciole";
+    };
   };
 
   outputs = {
