@@ -33,6 +33,7 @@
     mpv
     prismlauncher
     qbittorrent
+    deadlock-mod-manager-cef
     inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 

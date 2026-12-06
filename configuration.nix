@@ -65,11 +65,17 @@
 
   nix.settings = {
     experimental-features = ["nix-command" "flakes" "pipe-operators"];
-    substituters = ["https://ezkea.cachix.org" "https://hyprland.cachix.org" "https://noctalia.cachix.org"];
+    substituters = [
+      "https://ezkea.cachix.org" 
+      "https://hyprland.cachix.org" 
+      "https://noctalia.cachix.org"
+      "https://deadlock-mod-manager.cachix.org"
+    ];
     trusted-public-keys = [
       "ezkea.cachix.org-1:ioBmUbJTZIKsHmWWXPe1FSFbeVe+afhfgqgTSNd34eI="
       "hyprland.cachix.org-1:a7pgxzMz7+chwVL3/pzj6jIBMioiJM7ypFP8PwtkuGc="
       "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
+      "deadlock-mod-manager.cachix.org-1:wUjtzL6yN2i9zTq1YrXHBr0mx3LP7tBGsosk3N+/A/M="
     ];
     trusted-users = ["root" "@wheel"];
   };
