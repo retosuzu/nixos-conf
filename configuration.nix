@@ -191,6 +191,10 @@
       clean.extraArgs = "--keep-since 30d --keep 10";
       flake = "/home/callie/nix-config";
     };
+    nix-ld = {
+      enable = true;
+      libraries = [];
+    };
   };
 
   nixpkgs.config.allowUnfree = true;

@@ -39,6 +39,8 @@
     inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
+    fonts.fontconfig.enable = true;
+
     programs = {
     ghostty.enable = true;
     home-manager.enable = true;
