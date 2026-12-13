@@ -11,6 +11,7 @@
   imports = [
     ./hyprland.nix
     inputs.luciole.homeModules.default
+    ./fonts.nix
   ];
 
   home.packages = with pkgs; [
@@ -34,6 +35,7 @@
     prismlauncher
     qbittorrent
     deadlock-mod-manager-cef
+    (callPackage ./discord-phoenix.nix {})
     inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
